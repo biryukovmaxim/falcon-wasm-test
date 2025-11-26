@@ -116,7 +116,6 @@ version = "0.4.1"
 dependencies = [
  "cc",
  "glob",
- "libc",
  "pqcrypto-internals",
  "pqcrypto-traits",
  "wasm32-unknown-unknown-openbsd-libc",
@@ -129,7 +128,6 @@ dependencies = [
  "cc",
  "dunce",
  "getrandom",
- "libc",
  "wasm32-unknown-unknown-openbsd-libc",
 ]
 
